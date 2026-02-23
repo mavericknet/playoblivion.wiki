@@ -12,7 +12,7 @@ This wiki is continuously updated as the network evolves. Features, mechanics, a
 ### Development Section
 **If you are a developer** contributing to the project, **please make sure to follow our coding standards**, naming conventions, and structural guidelines. **Clear documentation** and maintainable code **are essential** for the long-term success of the network.
 
-### StaffSection
+### Staff Section
 If you are **part of the staff team**, refer to the appropriate sections for moderation systems, **administrative tools**, and internal procedures.
 For legal information, terms of service, and licensing details, please refer to the corresponding documentation sections within this repository.
 
