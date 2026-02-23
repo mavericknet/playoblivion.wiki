@@ -9,10 +9,10 @@ Inside this wiki you will find documentation **about server architecture**, **pl
 
 This wiki is continuously updated as the network evolves. Features, mechanics, and technical implementations may change over time to improve performance, gameplay balance, or infrastructure stability.
 
-###Development Section
+### Development Section
 **If you are a developer** contributing to the project, **please make sure to follow our coding standards**, naming conventions, and structural guidelines. **Clear documentation** and maintainable code **are essential** for the long-term success of the network.
 
-###StaffSection
+### StaffSection
 If you are **part of the staff team**, refer to the appropriate sections for moderation systems, **administrative tools**, and internal procedures.
 For legal information, terms of service, and licensing details, please refer to the corresponding documentation sections within this repository.
 
