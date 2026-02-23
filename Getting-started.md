@@ -1,4 +1,3 @@
-# Getting started
 ## Joining
 Use IP **__playoblivion.org__** (1.21.11) to join our Server.
 ## Server Navigation
