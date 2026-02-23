@@ -1,0 +1,1 @@
+![alt](https://media.discordapp.net/attachments/1474055441481990297/1474085344797393180/Neues_Projekt_1.png?ex=699dd675&is=699c84f5&hm=981937143abd64ac83d9ee342fd54afd3e221fa6cb387ba2a5cc3f5b920d165c&=&format=webp&quality=lossless&width=1876&height=622)
